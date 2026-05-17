@@ -1,0 +1,57 @@
+.main-content {
+  padding: 20px;
+  background-color: #121214;
+  min-height: 70vh;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: 20px auto;
+}
+
+.card {
+  background: #2d2d2d;
+  padding: 12px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.controls {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.load-btn {
+  background-color: #ff5722;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.load-btn:hover:not(:disabled) {
+  background-color: #e64a19;
+}
+
+.load-btn:disabled {
+  background-color: #555;
+  cursor: not-allowed;
+}
