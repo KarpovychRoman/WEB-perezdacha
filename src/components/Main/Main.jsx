@@ -1,57 +1,24 @@
-import React, { useState, useEffect } from "react";
+import React from "react";
+import Card from "../Card/Card";
 import "./Main.css";
 
-function Main() {
-  const [images, setImages] = useState([]);
-  const [page, setPage] = useState(1);
-  const [loading, setLoading] = useState(false);
-
-  // Функція для завантаження котиків (колишній api.js)
-  const fetchCats = async (pageNumber) => {
-    setLoading(true);
-    try {
-      const response = await fetch(`https://api.thecatapi.com/v1/images/search?limit=4&page=${pageNumber}`);
-      const data = await response.json();
-      
-      // Якщо це перша сторінка — записуємо котиків, якщо наступна — додаємо до вже існуючих
-      if (pageNumber === 1) {
-        setImages(data);
-      } else {
-        setImages((prevImages) => [...prevImages, ...data]);
-      }
-    } catch (error) {
-      console.error("Помилка завантаження:", error);
-    }
-    setLoading(false);
-  };
-
-  // Завантажуємо котиків автоматично при першому запуску сайту
-  useEffect(() => {
-    fetchCats(1);
-  }, []);
-
-  // Обробник для кнопки "Завантажити ще" (колишній events.js)
-  const handleLoadMore = () => {
-    const nextPage = page + 1;
-    setPage(nextPage);
-    fetchCats(nextPage);
-  };
-
+function Main({ cards }) {
   return (
     <main className="main-content">
-      {/* Галерея карток (колишній gallery.js) */}
-      <div className="gallery">
-        {images.map((cat, index) => (
-          <div className="card" key={cat.id || index}>
-            <img src={cat.url} alt="Милий котик" />
-          </div>
-        ))}
+      <div className="gallery-title-wrapper">
+        <h1 className="gallery-title">🌅 Галерея дивовижних пейзажів</h1>
+        <p className="gallery-subtitle">Лабораторна робота №12: Робота з React Props та списками</p>
       </div>
-
-      <div className="controls">
-        <button className="load-btn" onClick={handleLoadMore} disabled={loading}>
-          {loading ? "Завантаження..." : "Завантажити ще котиків"}
-        </button>
+      
+      <div className="gallery-grid">
+        {cards.map((card) => (
+          <Card 
+            key={card.id} 
+            title={card.title} 
+            description={card.description} 
+            image={card.image} 
+          />
+        ))}
       </div>
     </main>
   );
