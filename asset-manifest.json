@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/WEB-perezdacha/static/css/main.8f89f244.css",
+    "main.js": "/WEB-perezdacha/static/js/main.259c1154.js",
+    "index.html": "/WEB-perezdacha/index.html",
+    "main.8f89f244.css.map": "/WEB-perezdacha/static/css/main.8f89f244.css.map",
+    "main.259c1154.js.map": "/WEB-perezdacha/static/js/main.259c1154.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8f89f244.css",
+    "static/js/main.259c1154.js"
+  ]
+}
