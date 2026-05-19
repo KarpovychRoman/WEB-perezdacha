@@ -1,0 +1,162 @@
+/* Навігаційна панель */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #202024;
+  padding: 15px 40px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.navbar-logo {
+  color: #ff5722;
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+.navbar-links {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+.navbar-links a {
+  color: #e1e1e6;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  transition: color 0.2s, transform 0.2s;
+}
+.navbar-links a:hover {
+  color: #ff5722;
+}
+
+/* Загальні контейнери сторінок */
+.page-container {
+  max-width: 750px;
+  margin: 40px auto;
+  padding: 35px;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #334155;
+}
+.page-header {
+  border-bottom: 2px solid #f1f5f9;
+  padding-bottom: 20px;
+  margin-bottom: 25px;
+  text-align: center;
+}
+.page-header h1 {
+  font-size: 28px;
+  color: #1e293b;
+  margin: 0 0 8px 0;
+}
+.subtitle {
+  color: #64748b;
+  font-size: 16px;
+  margin: 0;
+}
+.page-content {
+  line-height: 1.6;
+  font-size: 15px;
+}
+.section-title {
+  color: #1e293b;
+  margin-top: 30px;
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+/* Списки */
+.custom-list {
+  padding-left: 20px;
+}
+.custom-list li {
+  margin-bottom: 12px;
+}
+
+/* Сітки карт технологій */
+.tech-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+.tech-card {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  padding: 15px;
+  border-radius: 10px;
+}
+.tech-card h4 {
+  margin: 0 0 8px 0;
+  color: #ff5722;
+}
+.tech-card p {
+  margin: 0;
+  font-size: 13.5px;
+  color: #475569;
+}
+
+/* Сітка контактів */
+.contact-info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  background-color: #f8fafc;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  margin-bottom: 25px;
+}
+.contact-item p {
+  margin: 4px 0 0 0;
+  color: #475569;
+}
+
+/* Форма контактів */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 100%;
+}
+.form-input {
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: inherit;
+  outline: none;
+  transition: border-color 0.2s;
+}
+.form-input:focus {
+  border-color: #ff5722;
+}
+.form-btn {
+  background-color: #ff5722;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+.form-btn:hover {
+  background-color: #e64a19;
+}
+
+/* Анімація появи сторінок */
+.animate-fade-in {
+  animation: fadeIn 0.4s ease-out;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

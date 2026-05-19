@@ -1,12 +1,14 @@
 import React from "react";
-import ColorBlock from "./components/ColorBlock";
-import "./App.css";
+import { BrowserRouter } from "react-router-dom";
+import AppRoutes from "./Routes";
+import Navbar from "./components/Navbar/Navbar";
 
 function App() {
   return (
-    <div className="App">
-      <ColorBlock />
-    </div>
+    <BrowserRouter>
+      <Navbar />
+      <AppRoutes />
+    </BrowserRouter>
   );
 }
 
