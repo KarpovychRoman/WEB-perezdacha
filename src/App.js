@@ -1,14 +1,11 @@
 import React from "react";
-import { BrowserRouter } from "react-router-dom";
-import AppRoutes from "./Routes";
-import Navbar from "./components/Navbar/Navbar";
+import Gallery from "./components/Gallery/Gallery";
 
 function App() {
   return (
-    <BrowserRouter>
-      <Navbar />
-      <AppRoutes />
-    </BrowserRouter>
+    <div className="App">
+      <Gallery />
+    </div>
   );
 }
 
